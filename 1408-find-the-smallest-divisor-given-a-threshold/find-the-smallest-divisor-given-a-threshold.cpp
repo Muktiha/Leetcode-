@@ -3,7 +3,7 @@ public:
     int smallestDivisor(vector<int>& nums, int threshold) {
         int low =1;
         int high= *max_element(nums.begin(), nums.end());
-        int ans =high;
+        int ans ;//=high;
         while(low<=high){
             int mid =(low+high)/2;
             int sum=0;
